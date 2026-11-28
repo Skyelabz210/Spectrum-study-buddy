@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "repository": "Skyelabz210/Spectrum-study-buddy",
+  "source_commit": "9964a9da8710eb49227dda2cf7c8b1f487fbc684",
+  "source_branch": "main",
+  "owner_instruction": "Retire CI; preserve only the named NINE65_v7 floating-point detection step.",
+  "definitions": [
+    {
+      "original_path": ".github/workflows/callflow-check.yml",
+      "archive_path": "archive/ci-retired/2026-11-28/github-workflows/callflow-check.yml",
+      "blob_sha": "c2b6753d929ac7bd8f8f433e3fd87d569f4a38aa",
+      "retained_float_step": false
+    }
+  ]
+}
